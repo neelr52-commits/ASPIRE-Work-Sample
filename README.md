@@ -64,7 +64,7 @@ Its results should be interpreted in the context of the selected features, histo
 
 - **Language:** Python
 - **Data Analysis:** pandas, NumPy
-- **Visualization:** Seaborn
+- **Visualization:** Matplotlib, Seaborn
 - **Machine Learning:** scikit-learn
 - **Environment:** Jupyter Notebook / Google Colab
 
